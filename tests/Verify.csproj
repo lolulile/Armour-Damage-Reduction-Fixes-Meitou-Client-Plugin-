@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <MeitouDir Condition="'$(MeitouDir)'==''">$(MSBuildProjectDirectory)/../lib</MeitouDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(MeitouDir)/0Harmony.dll" />
+    <Reference Include="$(MeitouDir)/Meitou.Core.dll" />
+    <Reference Include="$(MeitouDir)/Meitou.Data.dll" />
+    <Reference Include="$(MeitouDir)/Meitou.Simulation.dll" />
+    <Reference Include="$(MeitouDir)/MeitouClient.dll" />
+  </ItemGroup>
+</Project>

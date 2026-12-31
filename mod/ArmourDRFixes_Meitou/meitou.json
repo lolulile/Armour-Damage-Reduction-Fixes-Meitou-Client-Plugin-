@@ -1,0 +1,7 @@
+{
+  "id": "ArmourDRFixes_Meitou",
+  "version": "0.0.4",
+  "apiVersion": 11,
+  "assemblies": ["ArmourDRFixes_Meitou.dll"],
+  "entry": "Lolu.ArmourDRFixes.Plugin"
+}
